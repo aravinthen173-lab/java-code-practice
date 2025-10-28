@@ -1,0 +1,16 @@
+import java.util.Arrays; 
+
+class RA{
+    public static void main(String args[]){
+        // ROTATE AN ARRAY :(1 from the left)
+
+        int a[]={1,2,3,4,5};
+        int temp=a[0];
+        for(int i=1;i<a.length;i++){
+            a[i-1]=a[i];
+        }
+        a[a.length-1]=temp;
+        System.out.print("roatated array :" + Arrays.toString(a));
+
+    }
+}
